@@ -5,6 +5,15 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.2.2] - 2026-11-30 (`versionCode = 46`)
+
+### 🐛 跨午夜時間修正 / Fixed
+- 開始時間設在晚上 11 點後，結束時間現在會正確落在隔天，不再變成比開始還早的同一天。
+
+**English**: Events starting late at night now end on the following day instead of before they begin.
+
+---
+
 ## [v2.2.1] - 2026-11-29 (`versionCode = 45`)
 
 ### ⏰ 時間設定連動 / Changed
