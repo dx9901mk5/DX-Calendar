@@ -5,6 +5,15 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.2.1] - 2026-11-29 (`versionCode = 45`)
+
+### ⏰ 時間設定連動 / Changed
+- 在活動／待辦編輯頁選完「開始」或「結束」日期後，自動接著開啟時分選擇器（整日活動除外）；仍可單獨點日期或時間修改。
+
+**English**: Picking a start or end date now opens the time picker right away (except all-day events).
+
+---
+
 ## [v2.2.0] - 2026-11-29 (`versionCode = 44`)
 
 ### 💎 DX Pro 方案調整 / Changed
