@@ -14,7 +14,7 @@
 
 ---
 
-> 📢 本儲存庫僅發布 **DX日曆更新說明**：請見 [更新日誌](CHANGELOG.md) 或 [Releases](https://github.com/dx9901mk5/DX-Calendar/releases)。
+> 📢 公開儲存庫僅發布 **DX日曆更新說明**：請見 [更新日誌](CHANGELOG.md) 或 [Releases](https://github.com/dx9901mk5/DX-Calendar/releases)。
 
 ---
 
@@ -81,7 +81,6 @@
 
 > 🎁 **前 7 天全功能免費體驗（無廣告）**：首次安裝立即享 **7 天完整 DX Pro 體驗**，免費期間 **100% 不會出現任何廣告**！  
 > 🛡️ **低干擾廣告原則**：免費期結束後僅於設定頁底部顯示低干擾橫幅廣告（**絕無開屏廣告、絕無插頁廣告、絕無桌面小工具廣告**），並可隨時 **看 1 支短廣告免費解鎖 24 小時無廣告＋全功能 Pro**！  
-> 🔑 **支援序號解鎖**：App 內設定頁提供序號輸入欄位（`DXPRO-XXXX-XXXX-XXXX`），輸入專屬序號即可永久解鎖 Pro 權限。
 
 | 功能項目 | 免費版（含低干擾橫幅廣告） | DX Pro（100% 零廣告） |
 | :--- | :---: | :---: |
@@ -89,11 +88,11 @@
 | 年／月／週／日／時間表・多組 Gmail Google 日曆＆Tasks 雙向同步 | ✅ 永久免費 | ✅ 永久免費 |
 | 台灣／中國／香港農曆節氣、台灣假日、動態日期圖示、基礎 2 款小工具 | ✅ 永久免費 | ✅ 永久免費 |
 | **前 7 天全功能無廣告體驗** ＆ **看 1 支短廣告解鎖 24 小時全功能** | ✅ 免費提供 | ✅ 無需看廣告 |
-| 全部 5 款原生向量桌面小工具（含 7 天天氣）與 0–100% 自由透明度 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
-| 全品牌風格主題（仿V/O/M/G/S）與自訂月曆背景底圖 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
-| 多重連段追擊鬧鐘、全螢幕強提醒、自訂「幾天幾時幾分前」多組提醒 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
-| 離線語音快記、輪班排班、番茄鐘、雙時區、個人 LINE 智慧聯動 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
-| 雙指紋加密隱私日曆、🌸 女性健康 8 大追蹤範本、Google Drive 雲端備份 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
+| 提醒通知、全螢幕鬧鐘、自訂提前時間、雙指紋隱私日曆、備份還原 | ✅ 永久免費 | ✅ 永久免費 |
+| 離線語音快記、輪班排班、番茄鐘、雙時區、LINE 聯動、女性健康 | ✅ 永久免費 | ✅ 永久免費 |
+| 進階 3 款小工具（下一行程／倒數日／單週天氣） | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
+| 品牌風格主題（仿V/O/M/G/S）與自訂月曆背景圖 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
+| 多重連段追擊鬧鐘 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
 | 廣告顯示政策（絕無開屏／插頁／小工具廣告） | 僅設定頁橫幅廣告 | 🛡️ 100% 零廣告 |
 
 | Google Play 內購方案 | 建議定價 (TWD) | 說明 |
@@ -120,7 +119,7 @@ DX日曆由 **DX Ecosystem** 獨立設計開發，專注於打造兼具旗艦設
 ### 💎 免费版 vs DX Pro（前 7 天免费全体验・无广告）
 - **新手前 7 天完整免费体验**：体验期间 **100% 不会出现任何广告**。
 - **低干扰广告原则**：仅在免费期后于设置页底部展示横幅广告（**绝无开屏广告、插页广告或小组件广告**）；支持 **观看 1 支短广告免费解锁 24 小时无广告＋全功能 Pro**。
-- **Google Play 方案（新台币基准）**：月订阅 `NT$ 49/月`、年订阅 `NT$ 290/年`（主力推荐）、终身买断 `NT$ 590`、单纯去广告包 `NT$ 150`；App 内亦支持输入专属序列号（`DXPRO-XXXX-XXXX-XXXX`）永久解锁。
+- **Google Play 方案（新台币基准）**：月订阅 `NT$ 49/月`、年订阅 `NT$ 290/年`（主力推荐）、终身买断 `NT$ 590`、单纯去广告包 `NT$ 150`。
 
 ### 👤 关于我
 DX日历由 **DX Ecosystem** 独立开发，致力于提供极致美观、跨设备无缝协同且尊重用户隐私的日历体验。所有数据仅保留于您的设备与个人 Google 账号，无第三方服务器中转。
@@ -139,7 +138,7 @@ DX日历由 **DX Ecosystem** 独立开发，致力于提供极致美观、跨设
 ### 💎 Free vs DX Pro Plans (TWD Base Pricing)
 - **7-Day Full Free Trial (Zero Ads)**: Enjoy all DX Pro features free for the first 7 days with **ZERO ads guaranteed during the trial**.
 - **Respectful Ad Policy**: After the trial, only a subtle Banner ad is shown in Settings (**never any app-open ads, interstitial ads, or widget ads**). Watch 1 short rewarded ad anytime to unlock **24 hours of Ad-Free + Full DX Pro**.
-- **Google Play Billing Plans**: Monthly (`NT$ 49/mo`), Yearly (`NT$ 290/yr`, Best Value), Lifetime (`NT$ 590` one-time), Remove Ads Only (`NT$ 150` one-time), plus offline License Code redemption (`DXPRO-XXXX-XXXX-XXXX`) inside Settings.
+- **Google Play Billing Plans**: Monthly (`NT$ 49/mo`), Yearly (`NT$ 290/yr`, Best Value), Lifetime (`NT$ 590` one-time), Remove Ads Only (`NT$ 150` one-time).
 
 ### 👤 About
 **DX-Calendar** is independently crafted by **DX Ecosystem**. Your events, tasks, and private notes remain 100% on your device and your own Google account—never routed through third-party servers.
@@ -157,7 +156,7 @@ DX日历由 **DX Ecosystem** 独立开发，致力于提供极致美观、跨设
 ### 💎 無料版 vs DX Pro プラン（台湾ドル基準）
 - **初回 7 日間フル機能無料体験（広告なし）**：無料体験期間中は**一切の広告が表示されません**。
 - **控えめな広告ポリシー**：無料期間終了後も設定画面下部のバナー広告のみ（**起動時広告・全画面インタースティシャル広告・ウィジェット広告は一切なし**）。短い動画を1回視聴するだけで **24時間広告なし＆全Pro機能** をいつでも無料解放できます。
-- **Google Play 公式プラン**：月額 `NT$ 49`、年額 `NT$ 290`（おすすめ）、買い切り永久版 `NT$ 590`、広告削除パック `NT$ 150`、さらに設定画面からライセンスコード（`DXPRO-XXXX-XXXX-XXXX`）での解放にも対応。
+- **Google Play 公式プラン**：月額 `NT$ 49`、年額 `NT$ 290`（おすすめ）、買い切り永久版 `NT$ 590`、広告削除パック `NT$ 150`。
 
 ### 👤 アプリについて
 **DXカレンダー** は **DX Ecosystem** によって独立開発されています。予定やプライベートデータはすべて端末とご自身の Google アカウントにのみ保存され、第三者サーバーを経由することはありません。

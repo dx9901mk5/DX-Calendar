@@ -5,6 +5,22 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.2.0] - 2026-11-29 (`versionCode = 44`)
+
+### 💎 DX Pro 方案調整 / Changed
+- **永遠免費**：提醒通知、全螢幕鬧鐘、自訂提前時間、雙指紋隱私日曆、備份還原、語音快記、輪班排班、番茄鐘、雙時區、LINE 聯動、女性健康。
+- **Pro 功能**（7 天試用、看廣告 24 小時或購買後可用）：進階 3 款小工具、品牌風格主題與自訂背景圖、多重連段追擊鬧鐘。未解鎖時原本的主題與背景設定仍保留，解鎖後自動恢復。
+- 移除序號解鎖，付費一律透過 Google Play。
+
+### 🔒 隱私與穩定性 / Privacy & Fixed
+- 加入 Google UMP 廣告同意流程與「廣告隱私設定」入口。
+- 更新隱私權政策，說明 AdMob 廣告與內購的資料處理。
+- 修復查詢 Google Play 購買紀錄失敗時，可能誤清已購權益的問題。
+
+**English**: Core features (reminders, privacy calendar, backup and more) are now free permanently; Pro covers 3 extra widgets, brand themes/wallpaper and burst alarms. License codes removed. Added ad consent flow, updated privacy policy, and fixed a bug that could drop purchased entitlements when the purchase query failed.
+
+---
+
 ## [v2.1.9] - 2026-11-29 (`versionCode = 43`)
 
 ### 🐛 根治新建 Google／系統行事曆延遲顯示與重複建立 Bug / Fixed
