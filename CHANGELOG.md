@@ -5,6 +5,17 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.2.3] - 2026-11-30 (`versionCode = 47`)
+
+### 🗓 月曆小工具 / Fixed
+- 跨日或重開機後，月曆小工具會自動回到今天；原本有展開週次就維持展開並移到今天那一週。
+- 點 `now` 不再收合週次，改為移到今天那一週。
+- 改善午夜自動刷新的可靠度，並修正手動調整系統時間後小工具未更新。
+
+**English**: The month widget now jumps back to today after midnight or reboot, keeping the expanded week view; improved midnight refresh reliability.
+
+---
+
 ## [v2.2.2] - 2026-11-30 (`versionCode = 46`)
 
 ### 🐛 跨午夜時間修正 / Fixed
