@@ -5,6 +5,42 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.3.0] - 2026-11-30 (`versionCode = 48`)
+
+### 🔁 與 Google 日曆完整對應 / Google Calendar parity
+- 重複新增「隔 N 天」（可自訂天數），與「隔 N 週」都會同步成 Google 日曆的重複規則。
+- Google 重複活動也能「只刪這一次／這次與之後／整個系列」，結果會同步到 Google 日曆。
+- 連續好幾天的活動、排在多個日期的活動，刪除時也能只刪當天（會自動縮短或拆成兩段）。
+- 編輯 Google 活動不會再把原本的重複規則清掉（含結束日、次數與自訂規則）。
+- 修正剛新增、尚未同步的 Google 活動有時不顯示。
+- 選了農曆重複會自動存到本機日曆（Google 日曆不支援農曆），不再只剩第一天。
+
+### 📱 本機日曆 / Local calendar
+- 「例行中心」改為「本機日曆」分頁：用藥提醒與每日打卡、女性健康、隱私項目、農曆、七天天氣集中在這裡。
+- 新增七天天氣開關。用藥／打卡項目一律存本機；一般行程預設仍存 Google 日曆。
+
+### ☁️ 本機日曆跨裝置同步 / Local calendar sync
+- 本機日曆、用藥打卡、附件、單日刪除紀錄與範本，可透過你自己的 Google 雲端硬碟（App 專用資料夾）在手機、其他手機與 Chrome 擴充功能之間同步。
+- 新增或修改後立即上傳；其他裝置開啟 App 時或每 15 分鐘收到（Chrome 每分鐘檢查）；每天凌晨 3 點定時同步一次。隱私項目不同步。
+
+### ⏰ 連段鬧鐘 / Multi-call alarm
+- 本機與 Google 活動都能設連段鬧鐘；修正 Google 重複活動的連段鬧鐘排到錯的那一天。
+- Google 日曆有新活動同步進來時，自動重排提醒，不必先打開 App。
+
+### 📎 附件 / Attachments
+- 可附加圖片、PDF、Word、Excel、PowerPoint 與文字檔，並複製一份到 App 內（原檔刪掉也不影響）。
+- 可設附件到期日（預設活動結束日），到期滿一週會詢問「備份到手機後刪除／直接刪除／再保留一週」。
+
+### 🔗 其他 / Other
+- 詳情頁的連結可直接點開；Google 活動的連結會寫在備註最後一行。
+- 移除共用協作留言板（Google 日曆的邀請與共用日曆已有此功能）。
+- 分享文字「8點10分到9點10分」會正確解析結束時間，不再殘留在標題。
+- Google 雲端硬碟備份新增附件檔案、單日刪除紀錄、Google 活動連段鬧鐘與本機設定。
+
+**English**: Every-N-days repeats, Google recurring events support this/following/all deletes, multi-day events can delete a single day, local-only features grouped in a new Local Calendar tab, multi-call alarms for Google events fixed, attachments (images, PDF, Office) copied into the app with expiry cleanup, clickable links, fuller backups, and local-calendar sync across phones and the Chrome extension through your own Google Drive.
+
+---
+
 ## [v2.2.3] - 2026-11-30 (`versionCode = 47`)
 
 ### 🗓 月曆小工具 / Fixed
