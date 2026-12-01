@@ -5,6 +5,14 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.1] - 2026-12-01 (`versionCode = 51`)
+
+- 修正：從其他裝置同步到用藥／例行項目時，若這支手機沒開「用藥提醒與每日打卡」就不會提醒。沒自己設定過的手機會自動開啟並通知；自己關閉過的只通知、不改設定。
+- 資料庫升版缺少遷移時不再清空資料。
+- Fixed synced routine items not reminding on a second device; safer database upgrades.
+
+---
+
 ## [v2.4.0] - 2026-12-01 (`versionCode = 50`)　／　Chrome 擴充功能 v2.5.0
 
 ### 📨 連動鬧鐘邀請 / Alarm invitations
