@@ -5,6 +5,14 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.3] - 2026-12-01 (`versionCode = 53`)
+
+- 設定頁「匯入與匯出備份」簡化：雲端只留一顆「雲端硬碟同步」按鈕，資料固定存在你雲端硬碟的 App 隱藏資料夾，不用選位置。
+- 移除容易混淆的「備份並連動 Google 雲端硬碟 App 上傳」；手動「匯出／還原備份檔」保留。
+- Simpler backup settings: a single Google Drive sync button; the confusing "upload via Drive app" button is gone.
+
+---
+
 ## [v2.4.2] - 2026-12-01 (`versionCode = 52`)
 
 - 修正：設定頁「時區優先」等項目的值太長時，把標題和說明擠成直排。
