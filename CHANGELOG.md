@@ -5,6 +5,18 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.0] - 2026-12-01 (`versionCode = 50`)　／　Chrome 擴充功能 v2.5.0
+
+### 📨 連動鬧鐘邀請 / Alarm invitations
+- 開啟雲端硬碟同步的手機會登記為裝置。新增或編輯行程／待辦並開啟連動鬧鐘時，可勾選邀請其他手機；Chrome 擴充功能也能邀請手機。
+- 受邀手機同步後跳通知與詢問視窗，按「開啟鬧鐘」才會在該手機的時鐘 App 建立鬧鐘（Android 不允許背景建立）。支援本機日曆與 Google 日曆活動。
+- 連動鬧鐘狀態改為各手機自己記錄。
+
+### ☁️ 備份與同步 / Backup & sync
+- 第一次匯出或還原備份後，詢問是否用 Google 帳號開啟自動同步（同步檔放在雲端硬碟的 App 專用資料夾）。
+
+---
+
 ## [v2.3.1] - 2026-12-01 (`versionCode = 49`)　／　Chrome 擴充功能 v2.4.1
 
 ### ⏰ 刪除時一併處理連動鬧鐘 / Linked alarm cleanup
