@@ -5,6 +5,13 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.2] - 2026-12-01 (`versionCode = 52`)
+
+- 修正：設定頁「時區優先」等項目的值太長時，把標題和說明擠成直排。
+- Fixed a settings layout issue where long values squeezed the title into a vertical column.
+
+---
+
 ## Chrome 擴充功能 v2.5.1 - 2026-12-01
 
 - 修正 Google Tasks 清單超過 200 筆時項目看不到：未完成全部顯示；已完成依完成時間由新到舊，先顯示 30 筆，可按「顯示更多」。剛打勾的項目不會再從清單消失。
