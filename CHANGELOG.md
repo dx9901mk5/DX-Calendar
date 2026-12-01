@@ -5,6 +5,13 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## Chrome 擴充功能 v2.5.1 - 2026-12-01
+
+- 修正 Google Tasks 清單超過 200 筆時項目看不到：未完成全部顯示；已完成依完成時間由新到舊，先顯示 30 筆，可按「顯示更多」。剛打勾的項目不會再從清單消失。
+- Fixed completed Google Tasks disappearing from long lists in the Chrome extension.
+
+---
+
 ## [v2.4.1] - 2026-12-01 (`versionCode = 51`)
 
 - 修正：從其他裝置同步到用藥／例行項目時，若這支手機沒開「用藥提醒與每日打卡」就不會提醒。沒自己設定過的手機會自動開啟並通知；自己關閉過的只通知、不改設定。
