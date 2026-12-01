@@ -5,6 +5,15 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.4] - 2026-12-02 (`versionCode = 54`)　／　Chrome 擴充功能 v2.6.0
+
+### 🌸 粉色系圖示 / Pink icons
+- App：設定 → 動態通知與日期圖示，新增「圖示色系」：金黑（預設）或粉色。預設 DX、純日期（1–31）、星期幾＋日期三種樣式都有粉色版。
+- Chrome 擴充功能：「外觀」新增「工具列圖示」，可選金黑或粉色，以及 DX 圖示、今日日期、星期＋日期三種樣式；日期會跨日自動更新。
+- Pink icon palette for the app launcher icon and the Chrome toolbar icon (default, date, and weekday + date styles).
+
+---
+
 ## [v2.4.3] - 2026-12-01 (`versionCode = 53`)
 
 - 設定頁「匯入與匯出備份」簡化：雲端只留一顆「雲端硬碟同步」按鈕，資料固定存在你雲端硬碟的 App 隱藏資料夾，不用選位置。
