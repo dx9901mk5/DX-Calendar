@@ -5,6 +5,33 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.3.1] - 2026-12-01 (`versionCode = 49`)　／　Chrome 擴充功能 v2.4.1
+
+### ⏰ 刪除時一併處理連動鬧鐘 / Linked alarm cleanup
+- 刪除有「同步連動手機系統鬧鐘」的活動或待辦（只刪當天、這天與之後、整個）後，跳出提醒並可直接開啟時鐘 App。Android 不允許 App 直接刪除時鐘鬧鐘，需手動刪除。
+- 其他裝置或 Chrome 擴充功能刪除時，同步到手機會發通知；Chrome 版刪除時也會提示手機上的鬧鐘。
+- 修正重複待辦刪除某天後那天仍響鈴；修正 Google 活動連響次數多時刪除後仍可能繼續響。
+
+---
+
+## [Chrome 擴充功能 v2.4.0] - 2026-11-30
+
+### 🎨 與手機相同的主題 / Same themes as the app
+- 新增 Android App 的 7 種風格：金白、金色灰黑、仿V、仿O、仿M、仿G、仿S，色票與圓角和手機一致；可選跟隨系統／固定亮色／固定暗色。
+- 匯入 Android 備份時沿用手機選的主題。
+
+### 📅 Google 日曆與 Google Tasks / Google Calendar & Tasks
+- 「同步/App › Google 日曆與 Google Tasks」連結後，月曆與當日清單直接顯示 Google 日曆活動與 Google Tasks，可選要顯示哪些日曆與清單。
+- 新增行程預設存到 Google 日曆（可選日曆，也可改存本機）；農曆重複、倒數日仍存本機。一句話快記同樣適用。
+- 可編輯、拖曳改期、刪除 Google 活動；重複活動可「只刪這次／這次與之後／整個系列」，連續好幾天的活動可只刪當天，與 Google 日曆一致。
+- 連結欄位與手機一樣寫在備註最後一行（🔗），兩邊都能點開。
+- Google Tasks：新增到選取日期、打勾完成、改期、刪除。
+
+### 🗓️ 小工具式週次展開 / Widget-style week accordion
+- 月曆和手機小工具一樣：預設展開今天那一週，顯示整週的活動卡片；點其他日期就展開那一週，再點同一天收合。可在「排班/倒數 › 本機附屬功能」關閉。
+
+---
+
 ## [v2.3.0] - 2026-11-30 (`versionCode = 48`)
 
 ### 🔁 與 Google 日曆完整對應 / Google Calendar parity
