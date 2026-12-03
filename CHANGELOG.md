@@ -5,6 +5,11 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.11] - 2026-12-04 (`versionCode = 61`)　／　Chrome 擴充功能 v2.6.2
+- 主題：「金白」與「金黑」合併成「金邊」，明亮時珍珠白底、暗色時金色灰黑底，跟著手機亮暗自動切換。
+- 主題：泡泡糖改成天空藍（糖果藍），不再和草莓牛奶同為粉色。
+- 主題：草莓牛奶鋪上草莓桌布、泡泡糖鋪上泡泡桌布，明亮與暗色底各有自己的濃淡；Chrome 擴充功能同步（v2.6.2）。
+
 ## [v2.4.10] - 2026-12-03 (`versionCode = 60`)
 - 待辦：在行事曆點開 Google Tasks 項目，詳情裡標題旁多了勾選圓圈，點一下標示完成／取消完成，並同步寫回 Google Tasks；右上角「開啟 Google Tasks」維持不變。
 - Google Tasks 自備憑證教學改成由上到下的 5 個步驟，前 4 步各有「開啟」按鈕直接前往對應的 Google Cloud 頁面。
