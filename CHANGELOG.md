@@ -5,6 +5,9 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.16] - 2026-12-05 (`versionCode = 66`)
+- 新增：設定頁 Pro 方案區加入「兌換優惠碼（Google Play）」按鈕，點下去開 Play 兌換頁，兌換完回到 App 會自動更新 Pro 狀態。
+
 ## [v2.4.15] - 2026-12-04 (`versionCode = 65`)　／　Chrome 擴充功能 v2.6.4
 - 桌面圖示跟著主題換色：12 個主題各有「預設 DX」「純日期」「星期＋日期」三種樣式；換主題確定後桌面圖示立刻同步。設定頁原本的「圖示色系（金黑／粉色）」改成跟隨主題。
 - 通知上的圖示顏色與大圖示也跟著目前主題。
