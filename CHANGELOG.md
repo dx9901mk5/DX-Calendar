@@ -5,6 +5,9 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.18] - 2026-12-06 (`versionCode = 68`)
+- 改進：已購買 Pro 後，設定頁的方案區會用綠底顯示「✅ DX Pro 正式會員」與感謝說明，並隱藏購買按鈕，一眼就能看出已是付費狀態。
+
 ## [v2.4.17] - 2026-12-06 (`versionCode = 67`)
 - 修正：按「恢復已購買項目」，以及兌換優惠碼後回到 App，現在會跳出結果提示（已恢復／查無購買紀錄／無法連線 Google Play）；以前不論結果都完全沒有反應。
 
