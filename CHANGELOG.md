@@ -5,6 +5,9 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.17] - 2026-12-06 (`versionCode = 67`)
+- 修正：按「恢復已購買項目」，以及兌換優惠碼後回到 App，現在會跳出結果提示（已恢復／查無購買紀錄／無法連線 Google Play）；以前不論結果都完全沒有反應。
+
 ## [v2.4.16] - 2026-12-05 (`versionCode = 66`)
 - 新增：設定頁 Pro 方案區加入「兌換優惠碼（Google Play）」按鈕，點下去開 Play 兌換頁，兌換完回到 App 會自動更新 Pro 狀態。
 
