@@ -53,7 +53,7 @@
 </p>
 
 ### 💻 同步推出：DX日曆 Chrome / Edge 桌面擴充功能 (`v2.1.1`)
-- **與 Android App 100% 功能對齊且免費**：支援 Popup 彈窗／Chrome Side Panel 側邊欄／獨立雙欄桌面大視窗、繁中／簡中／英／日四語系切換、農曆節氣、7 天天氣、離線語音快記、24h 雙時區時間軸、輪班連點排班、🌸 女性健康 8 大範本、自訂幾天幾時幾分前提醒、背景番茄鐘與 `.dxbackup.json` 雙向無損互通（並與 Android App 互相串聯）。
+- **與 Android App 100% 功能對齊且免費**：支援 Popup 彈窗／Chrome Side Panel 側邊欄／獨立雙欄桌面大視窗、繁中／簡中／英／日四語系切換、農曆節氣、7 天天氣、離線語音快記、24h 雙時區時間軸、輪班連點排班、🌸 女性健康 8 大範本、自訂幾天幾時幾分前提醒與 `.dxbackup.json` 雙向無損互通（並與 Android App 互相串聯）。
 - **下載安裝**：Chrome Web Store 審查通過後，搜尋「DX日曆」即可安裝。
 
 ---
@@ -72,7 +72,7 @@
 4. **跨生態雙向同步與智慧輸入**：
    - 支援**多組 Gmail 帳號**與 Google 日曆雙向同步（點入直接編輯／刪除、真實提醒分鐘數同步、**Gemini 語音助理新增行程即時聯動**）。
    - **Google Tasks** 排於各 Gmail 帳號最下方（官方藍色打勾圖示、支援時刻辨識與補設時間、一鍵直開 Google Tasks App；雲端同步支援使用者依內建 4 步驟彈出教學免費自帶 Google Cloud Desktop OAuth 憑證直連，Keystore 硬體加密保存於本機）。
-   - **個人 LINE 智慧聯動**：免 API 零費用，透過「分享 → 加入 DX日曆」、選字「加入 DX日曆」或剪貼簿貼上多行通知自動擷取標題、時間、地點與連結；另支援**離線語音快記**、**輪班排班一鍵連點**、**長按跨日改期**、**番茄鐘**與**聯絡人生日自動匯入**。
+   - **個人 LINE 智慧聯動**：免 API 零費用，透過「分享 → 加入 DX日曆」、選字「加入 DX日曆」或剪貼簿貼上多行通知自動擷取標題、時間、地點與連結；另支援**離線語音快記**、**輪班排班一鍵連點**、**長按跨日改期**與**聯絡人生日自動匯入**。
 5. **精準強提醒、吃藥例行與專屬隱私**：
    - 通知跳出完整帶出 **`📅 事件名稱 · 時間`** 與 **`☑️ 任務名稱 · 時間`**，支援 **Android 16 動態島／原子島通知**、**多重連段追擊鬧鐘**、**全螢幕鬧鐘強提醒**、**自訂「幾天幾時幾分前」多組提醒**、**隔 N 週重複＋提早通知**，並嚴格遵守「日曆預設不提示」規則。
    - 新增事件頁內建 **「啟用吃藥／例行提醒」** 開關（自動展開重複週期、服藥快捷時段與不塞爆月曆選項）；設定頁提供 **🌸 女性健康（8 組追蹤範本＋臨時專屬檢視，預設關閉）** 與設定最底部的 **雙指紋加密隱私日曆**，以及 Google Drive 完整雲端備份還原。
@@ -89,7 +89,7 @@
 | 台灣／中國／香港農曆節氣、台灣假日、動態日期圖示、基礎 2 款小工具 | ✅ 永久免費 | ✅ 永久免費 |
 | **前 7 天全功能無廣告體驗** ＆ **看 1 支短廣告解鎖 24 小時全功能** | ✅ 免費提供 | ✅ 無需看廣告 |
 | 提醒通知、全螢幕鬧鐘、自訂提前時間、雙指紋隱私日曆、備份還原 | ✅ 永久免費 | ✅ 永久免費 |
-| 離線語音快記、輪班排班、番茄鐘、雙時區、LINE 聯動、女性健康 | ✅ 永久免費 | ✅ 永久免費 |
+| 離線語音快記、輪班排班、雙時區、LINE 聯動、女性健康 | ✅ 永久免費 | ✅ 永久免費 |
 | 進階 3 款小工具（下一行程／倒數日／單週天氣） | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
 | 品牌風格主題（仿V/O/M/G/S）與自訂月曆背景圖 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
 | 多重連段追擊鬧鐘 | 🎁 試用／24h 解鎖 | ⭐ 永久解鎖 |
@@ -113,7 +113,7 @@ DX日曆由 **DX Ecosystem** 獨立設計開發，專注於打造兼具旗艦設
 ### ✨ 核心亮点
 - **多设备体验一律免费**：手机单栏（支持上滑手势压缩月历并在各日期下叠加事件彩条，设置页提供独立开关默认开启）、折叠屏双栏、8/10 英寸平板三栏及 Chrome 桌面扩展，全部免费不设门槛。
 - **高颜值主题与矢量超清小组件**：默认金白／金色灰黑双主题随系统自动切换，另提供仿 V/O/M/G/S 风格与自定义底图；5 款 100% 原生矢量 `TextView` 桌面小组件（含 60fps 周展开动画与 7 天天气）。
-- **强大同步与效率工具**：支持多组 Gmail 账号与 Google 日历双向编辑／真实提醒同步、Gemini 语音助理即时联动、Google Tasks 同步与补设时间、个人 LINE 分享／选字／剪贴簿快建日程、离线语音快记、轮班排班、番茄钟、双时区、多重连段追击闹钟、自定义「几天几时几分前」多组提醒、吃药／例行自定义重复逻辑、女性健康 8 大模板（默认关闭）与双指纹加密隐私日历。
+- **强大同步与效率工具**：支持多组 Gmail 账号与 Google 日历双向编辑／真实提醒同步、Gemini 语音助理即时联动、Google Tasks 同步与补设时间、个人 LINE 分享／选字／剪贴簿快建日程、离线语音快记、轮班排班、双时区、多重连段追击闹钟、自定义「几天几时几分前」多组提醒、吃药／例行自定义重复逻辑、女性健康 8 大模板（默认关闭）与双指纹加密隐私日历。
 - **按所在地自动选择所属农历**：默认自动识别地区（台湾农历／中国农历／香港农历），支持 24 节气与节日独立管理。
 
 ### 💎 免费版 vs DX Pro（前 7 天免费全体验・无广告）
@@ -132,7 +132,7 @@ DX日历由 **DX Ecosystem** 独立开发，致力于提供极致美观、跨设
 ### ✨ Key Features
 - **Multi-Device Experience Always Free**: Seamless adaptive UI across phones (including swipe-up month-to-schedule gesture with a dedicated Settings toggle, ON by default), unfolded foldables (dual-pane), 8"/10" tablets (triple-pane + keyboard shortcuts), and our desktop Chrome extension—100% free with zero paywall.
 - **Luxury Themes & Crisp Native Vector Widgets**: Gold-White (light default) & Gold-Charcoal (dark default) following system theme, plus 5 brand-inspired styles & custom wallpaper. 5 native vector `TextView` home widgets (including 60fps accordion week-expand animation, `now` pill, 0–100% opacity, and 7-day weather).
-- **Two-Way Sync & Productivity Suite**: Multi-Gmail Google Calendar two-way edit/delete & real reminder sync, instant Gemini Voice Assistant sync via `ContentObserver`, Google Tasks sync with due-time support, personal LINE Share/Process-Text/Clipboard quick-add, offline voice quick-add, shift-work stamp templates, long-press reschedule, Pomodoro timer, dual time zones, multi-call burst alarms, custom `D/H/M` reminders, every-N-weeks recurrence, medication/routine presets, optional 🌸 Women's Health tracker (8 presets, OFF by default), dual-fingerprint encrypted Privacy Vault, and Google Drive full backup.
+- **Two-Way Sync & Productivity Suite**: Multi-Gmail Google Calendar two-way edit/delete & real reminder sync, instant Gemini Voice Assistant sync via `ContentObserver`, Google Tasks sync with due-time support, personal LINE Share/Process-Text/Clipboard quick-add, offline voice quick-add, shift-work stamp templates, long-press reschedule, dual time zones, multi-call burst alarms, custom `D/H/M` reminders, every-N-weeks recurrence, medication/routine presets, optional 🌸 Women's Health tracker (8 presets, OFF by default), dual-fingerprint encrypted Privacy Vault, and Google Drive full backup.
 - **Regional Lunar Calendars**: Automatically selects your regional lunar calendar (Taiwan / China / Hong Kong Lunar) with 24 solar terms & customizable holiday filters.
 
 ### 💎 Free vs DX Pro Plans (TWD Base Pricing)
@@ -151,7 +151,7 @@ DX日历由 **DX Ecosystem** 独立开发，致力于提供极致美观、跨设
 ### ✨ 主な機能
 - **マルチデバイス体験は完全無料**：スマートフォン（上スワイプで月間カレンダー圧縮＋スケジュール表示、設定に個別ON/OFFスイッチ搭載）、折りたたみ端末の2画面表示、タブレット3画面レイアウト、デスクトップ向け Chrome 拡張機能まで、すべて無料で利用可能。
 - **洗練されたテーマ＆高精細ベクターウィジェット**：システム連動のゴールドホワイト／ゴールドチャコールを標準搭載し、カスタム背景や5種類のネイティブベクターホームウィジェット（60fps週展開アニメーション・7日間天気・透明度0〜100%）に対応。
-- **双方向同期＆生産性ツール**：複数 Gmail アカウントの Google カレンダー双方向編集＆リマインダー同期、Gemini 音声アシスタント即時連動、Google Tasks 同期、LINE 共有／テキスト選択／クリップボードからの予定作成、オフライン音声入力、シフトスタンプ、ポモドーロタイマー、デュアルタイムゾーン、連続呼び出しアラーム、カスタム「○日○時間○分前」通知、服薬・ルーティン管理、女性健康トラッカー（初期設定オフ）、デュアル指紋暗号化プライベートカレンダー、Google Drive バックアップに対応。
+- **双方向同期＆生産性ツール**：複数 Gmail アカウントの Google カレンダー双方向編集＆リマインダー同期、Gemini 音声アシスタント即時連動、Google Tasks 同期、LINE 共有／テキスト選択／クリップボードからの予定作成、オフライン音声入力、シフトスタンプ、デュアルタイムゾーン、連続呼び出しアラーム、カスタム「○日○時間○分前」通知、服薬・ルーティン管理、女性健康トラッカー（初期設定オフ）、デュアル指紋暗号化プライベートカレンダー、Google Drive バックアップに対応。
 
 ### 💎 無料版 vs DX Pro プラン（台湾ドル基準）
 - **初回 7 日間フル機能無料体験（広告なし）**：無料体験期間中は**一切の広告が表示されません**。
