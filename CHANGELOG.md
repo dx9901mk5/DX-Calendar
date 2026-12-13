@@ -5,6 +5,10 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.24] - 2026-12-14 (`versionCode = 74`)　／　Chrome 擴充功能 v2.6.6
+- 新增：App 內評分。安裝滿 3 天且儲存過幾次行程後，可能會跳出 Google Play 評分視窗；設定頁「關於」也可直接到 Google Play 給評分。
+- Chrome 擴充功能：Android App 的測試申請步驟改為直接前往 Google Play 正式版下載。
+
 ## [v2.4.23] - 2026-12-11 (`versionCode = 73`)
 - 排班範本可以修改了：長按範本（或點選後按「✏️ 修改」）即可自訂名稱、開始與結束時間（可跨到隔天）和顏色，也能刪除。
 - 新增／編輯行程時可以自選「事件顏色」，除了內建色盤也能自訂任意顏色（本機行事曆）。
