@@ -5,6 +5,10 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.25] - 2026-12-14 (`versionCode = 75`)
+- 新增：完整英文與日文介面（含小工具、通知與鬧鐘畫面），依手機或 App 語言自動切換；其他語言顯示英文。
+- 語音／文字快速新增目前仍只能辨識中文語句。
+
 ## [v2.4.24] - 2026-12-14 (`versionCode = 74`)　／　Chrome 擴充功能 v2.6.6
 - 新增：App 內評分。安裝滿 3 天且儲存過幾次行程後，可能會跳出 Google Play 評分視窗；設定頁「關於」也可直接到 Google Play 給評分。
 - Chrome 擴充功能：Android App 的測試申請步驟改為直接前往 Google Play 正式版下載。
