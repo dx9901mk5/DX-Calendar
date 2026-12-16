@@ -5,6 +5,9 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.33] - 2026-12-16 (`versionCode = 83`)
+- 維護：封閉測試結束，發布新版號讓原測試人員統一升級到正式版；功能與 2.4.32 相同。
+
 ## [v2.4.32] - 2026-12-15 (`versionCode = 82`)
 - 修正：車機等收不到 Google 推播的裝置，Google 日曆一天才同步一次，手機新增的行程要打開 Google 日曆 App 才會出現；現在 DX日曆回到畫面時會請系統同步 Google 日曆（5 分鐘最多一次）。
 
