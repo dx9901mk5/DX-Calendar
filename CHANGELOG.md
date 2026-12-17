@@ -5,6 +5,10 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.35] - 2026-12-17 (`versionCode = 85`)
+- 新增：語音新增行程可改用自己的 Gemini API 金鑰，走 Google gemini-transcribe-live-1 即時辨識（smart 模式：自動標點、數字格式化），邊講邊出字；設定在「日曆檢視與提醒偏好 → 語音輸入（Gemini Live）」，附金鑰輸入框、測試按鈕與圖文申請教學。沒填金鑰仍用手機內建語音辨識；連線失敗可一鍵改回內建辨識。
+- 金鑰只存在手機，不納入 App 備份與 Android 自動備份；新增麥克風權限（只在使用 Gemini Live 時要求），隱私權政策同步更新。
+
 ## [v2.4.34] - 2026-12-17 (`versionCode = 84`)
 - 修正：促銷代碼輸入快速打字不再掉字，鍵盤按「前往」可直接兌換；「恢復購買」不再因同時查詢兩次而誤報查無購買。
 - 調整：Pro 兌換改成直接輸入「Google Play 促銷代碼」，按兌換會帶著代碼開啟 Play 兌換頁；回到 App 時都會自動查一次 Play 購買紀錄，兌換完回來即解鎖。查無購買時的提示改為請輸入促銷代碼（各語系同步）。

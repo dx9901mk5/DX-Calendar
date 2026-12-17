@@ -21,7 +21,7 @@
   <div class="wrap">
     <div class="card">
       <h1>DX日曆 (DX-Calendar) 隱私權政策 / Privacy Policy</h1>
-      <p>最後更新日期 / Last Updated: 2026-11-29 · 開發者 / Developer: dx9901mk5 (<a href="mailto:dx9901mk5@gmail.com">dx9901mk5@gmail.com</a>)</p>
+      <p>最後更新日期 / Last Updated: 2026-12-17 · 開發者 / Developer: dx9901mk5 (<a href="mailto:dx9901mk5@gmail.com">dx9901mk5@gmail.com</a>)</p>
       <p><a href="index.html">← 返回首頁 / Back to Home</a></p>
     </div>
 
@@ -40,6 +40,7 @@
             <li><strong>行事曆 (READ/WRITE_CALENDAR)</strong>：僅於本機讀取與編輯您裝置上的系統／Google 行事曆。</li>
             <li><strong>聯絡人 (READ_CONTACTS，可選)</strong>：僅於您主動點擊「匯入聯絡人生日」時於本機讀取生日日期以計算倒數與歲數，資料完全留存於裝置本機。</li>
             <li><strong>生物辨識 (BIOMETRIC)</strong>：僅供「隱私日曆」本機解鎖使用，敏感內容以 Android Keystore <code>AES-256-GCM</code> 硬體加密儲存於本機。</li>
+            <li><strong>麥克風 (RECORD_AUDIO，可選)</strong>：僅在您於「設定 → 日曆檢視與提醒偏好 → 語音輸入（Gemini Live）」填入<strong>您自己的 Gemini API 金鑰</strong>，並按麥克風語音新增行程時才會錄音；錄音以串流方式直接傳送到 Google Gemini API（gemini-transcribe-live-1）轉成文字，不經過開發者伺服器，也不會在本機留存錄音檔。Google 如何處理這些資料依 Gemini API 條款而定（免費層內容可能被 Google 用來改進產品）。金鑰只存在您的裝置，不納入備份。未填金鑰時改用手機內建語音辨識，App 不會自行錄音。</li>
             <li><strong>網路 (INTERNET)</strong>：用於同步您主動授權之 Google Tasks、取得免定位權限之 Open-Meteo 7 天天氣預報（依系統時區對應城市座標），載入廣告與處理內購（Google Play 版），以及檢查 GitHub 新版更新（非 Play 版）。</li>
           </ul>
         </li>
@@ -62,6 +63,7 @@
             <li><strong>Calendar (READ/WRITE_CALENDAR)</strong>: Used solely on-device to display and edit calendars stored in Android CalendarProvider.</li>
             <li><strong>Contacts (READ_CONTACTS, optional)</strong>: Used strictly on-device when you tap "Import Contact Birthdays" to read birthday dates and calculate countdowns/ages locally.</li>
             <li><strong>Biometrics</strong>: Used exclusively on-device to unlock the AES-256-GCM hardware-encrypted Privacy Calendar.</li>
+            <li><strong>Microphone (RECORD_AUDIO, optional)</strong>: Audio is recorded only when you enter <strong>your own Gemini API key</strong> under Settings → Voice input (Gemini Live) and tap the mic to add an event by voice. Audio is streamed directly to the Google Gemini API (gemini-transcribe-live-1) for transcription, never passes through a developer server, and no recording is kept on the device. Google's handling is governed by the Gemini API terms (free-tier content may be used by Google to improve its products). The key stays on your device and is excluded from backups. Without a key, the phone's built-in speech recognition is used and the app does not record audio itself.</li>
             <li><strong>Internet</strong>: Used for user-authorized Google Tasks sync, timezone-based 7-day weather via Open-Meteo (without requesting GPS location), loading ads and processing purchases (Google Play build), and GitHub update checks (non-Play build).</li>
           </ul>
         </li>
