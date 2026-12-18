@@ -5,6 +5,9 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.36] - 2026-12-18 (`versionCode = 86`)
+- 修正：Gemini Live 語音輸入連不上（伺服器以二進位訊框回傳，舊版沒接收，一直等不到連線完成）；伺服器中途斷線時也會立即顯示錯誤並可改用內建辨識。
+
 ## [v2.4.35] - 2026-12-17 (`versionCode = 85`)
 - 新增：語音新增行程可改用自己的 Gemini API 金鑰，走 Google gemini-transcribe-live-1 即時辨識（smart 模式：自動標點、數字格式化），邊講邊出字；設定在「日曆檢視與提醒偏好 → 語音輸入（Gemini Live）」，附金鑰輸入框、測試按鈕與圖文申請教學。沒填金鑰仍用手機內建語音辨識；連線失敗可一鍵改回內建辨識。
 - 金鑰只存在手機，不納入 App 備份與 Android 自動備份；新增麥克風權限（只在使用 Gemini Live 時要求），隱私權政策同步更新。
