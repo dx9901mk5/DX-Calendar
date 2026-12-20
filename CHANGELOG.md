@@ -5,6 +5,10 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.39] - 2026-12-20 (`versionCode = 89`)
+- 支援 Android 17（SDK 37），更新建置工具與廣告元件。
+- 修正：Android 17 上自訂提醒音樂可能沒有聲音（改由系統當通知鈴聲播放）。
+
 ## [v2.4.38] - 2026-12-20 (`versionCode = 88`)
 - 改進：激勵影片廣告改為打開「方案」區塊時才載入（不再每次開 App 就載入），減少不必要的廣告請求與流量。
 
