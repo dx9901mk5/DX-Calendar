@@ -37,9 +37,15 @@
 </p>
 <p align="center">
   <img src="docs/screenshots/v2.4.24/05-alarm-options.png" width="23%" alt="連段鬧鐘設定" />
-  <img src="docs/screenshots/v2.4.24/06-tasks.png" width="23%" alt="Google Tasks 待辦" />
+  <img src="docs/screenshots/v2.4.41/zh/settings-05-icon-widgets.png" width="23%" alt="設定：圖示與小工具" />
   <img src="docs/screenshots/v2.4.24/07-theme-strawberry.png" width="23%" alt="草莓牛奶主題" />
   <img src="docs/screenshots/v2.4.24/08-theme-dark.png" width="23%" alt="深色主題" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/v2.4.41/zh/settings-02-view.png" width="23%" alt="設定：日曆檢視" />
+  <img src="docs/screenshots/v2.4.41/zh/tutorial-mindmap.png" width="23%" alt="教學心智圖" />
+  <img src="docs/screenshots/v2.4.41/en/settings-04-appearance.png" width="23%" alt="Settings: Appearance (English)" />
+  <img src="docs/screenshots/v2.4.41/en/tutorial-mindmap.png" width="23%" alt="Tutorial mind map (English)" />
 </p>
 <p align="center">
   <img src="docs/screenshots/v2.4.24/11-tablet10.png" width="60%" alt="10 吋平板三欄" />
