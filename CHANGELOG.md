@@ -5,6 +5,9 @@ All notable changes to **DX-Calendar** are documented in this file.
 
 ---
 
+## [v2.4.43] - 2026-12-28 (`versionCode = 93`)
+- 修正：在「隱私項目」裡編輯早期版本建立的待辦並保存，會多出一筆行程、原本的待辦沒有改到。
+
 ## [v2.4.42] - 2026-12-28 (`versionCode = 92`)
 - 新增：長按桌面圖示會跳出選單，可直接新增行程、語音新增、開待辦事項、看今天行程。
 - 優化：功能優化。
